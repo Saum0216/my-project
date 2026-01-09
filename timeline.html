@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_drop_down" />
+	<meta content="width=device-width, initial-scale=1" name="viewport" />
+
+	<style>
+		* {
+			box-sizing: border-box;
+		}
+
+		html {
+			height: 100%;
+		}
+
+		body {
+			margin: 0;
+		}
+
+		img {
+			vertical-align: middle;
+			max-width: 100%;
+			display: inline-block;
+		}
+
+		h2 {
+			font-size: 50px;
+			background: #29BB81;
+			background: -webkit-linear-gradient(to right,
+					#29BB81,
+					#2A8AD3);
+			background: linear-gradient(to right,
+					#29BB81,
+					#2A8AD3);
+			-webkit-background-clip: text;
+			-webkit-text-fill-color: transparent;
+		}
+
+		.inline-block {
+			max-width: 100%;
+			display: inline-block;
+		}
+
+		.page-wrapper {
+			z-index: 0;
+			position: relative;
+		}
+
+		.container {
+			width: 90vh;
+			max-width: 1360px;
+			margin-right: auto;
+			margin-left: auto;
+		}
+
+		.margin-bottom-medium {
+			margin-bottom: 32px;
+		}
+
+		.paragraph-large {
+			letter-spacing: -0.02em;
+			font-size: 24px;
+			font-weight: 700;
+		}
+
+		.section-timeline-header {
+			background-color: white;
+		}
+
+		.padding-vertical-xlarge {
+			padding-top: 120px;
+			padding-bottom: 120px;
+		}
+
+		.timeline-main-heading-wrapper {
+			color: black;
+			text-align: center;
+			max-width: 640px;
+			margin-left: auto;
+			margin-right: auto;
+		}
+
+		.timeline-elements {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			max-width: 1120px;
+			margin-left: auto;
+			margin-right: auto;
+			position: relative;
+		}
+
+		.timeline-element {
+			z-index: 2;
+			display: grid;
+			grid-column-gap: 0;
+			grid-row-gap: 0;
+			grid-template-rows: auto;
+			grid-template-columns: 1fr 180px 1fr;
+			grid-auto-columns: 1fr;
+			padding-top: 80px;
+			padding-bottom: 80px;
+			position: relative;
+		}
+
+		.timline-left {
+			text-align: right;
+			justify-content: flex-end;
+			align-items: stretch;
+		}
+
+		.timeline-center {
+			justify-content: center;
+			display: flex;
+		}
+
+		.timeline-element-date-text {
+			color: black;
+			letter-spacing: -0.03em;
+			font-size: 48px;
+			font-weight: 600;
+			line-height: 1.2;
+			position: sticky;
+			top: 50vh;
+		}
+
+		.timeline-text {
+			color: black;
+			font-size: 24px;
+			font-weight: 500;
+			line-height: 1.3;
+		}
+
+		.timeline-circle {
+			background-color: #8cf7c3;
+			border-radius: 100%;
+			width: 15px;
+			height: 15px;
+			position: sticky;
+			top: 50vh;
+			box-shadow: 0 0 0 3px #29BB81;
+		}
+
+		.timeline-progress {
+			z-index: -2;
+			background: #29BB81;
+			background: -webkit-linear-gradient(to bottom,
+					#29BB81,
+					#8cf7c3);
+			background: linear-gradient(to bottom,
+					#29BB81,
+					#8cf7c3);
+			width: 5px;
+			height: 100%;
+			position: absolute;
+		}
+
+		.timeline-progress-bar {
+			z-index: -1;
+			background: #29BB81;
+			background: -webkit-linear-gradient(to bottom,
+					#2A8AD3,
+					#6DF5FF);
+			background: linear-gradient(to bottom,
+					#2A8AD3,
+					#6DF5FF);
+			width: 5px;
+			height: 50vh;
+			position: fixed;
+			inset: 0 auto 50vh;
+		}
+
+		.section-timeline {
+			background-color: white;
+			z-index: -3;
+			position: relative;
+		}
+
+		.margin-bottom-xlarge {
+			margin-bottom: 50px;
+		}
+
+		.overlay-fade-top {
+			background-image: linear-gradient(white, white);
+			height: 80px;
+			position: absolute;
+			inset: auto 0% 0%;
+		}
+
+		.overlay-fade-bottom {
+			background-image: linear-gradient(to top, white, white);
+			height: 80px;
+			position: absolute;
+			inset: auto 0% 0%;
+		}
+
+		.material-symbols-outlined {
+			margin-left: 50%;
+			font-variation-settings:
+				'FILL' 0,
+				'wght' 400,
+				'GRAD' 0,
+				'opsz' 24;
+		}
+
+		.topbar {
+			display: grid;
+			grid-template-columns: 10% 87% 3%;
+			height: 100px;
+			background-color: #29BB81;
+			width: 100%;
+			margin: 0;
+			padding: 0;
+			align-items: center;
+			justify-content: center;
+			position: fixed;
+			font-size: 20px;
+			z-index: 10000;
+			color: #8cf7c3;
+			box-shadow: 5px 0px 15px rgba(0, 0, 0, 0.5);
+		}
+
+		.dropdowns {
+			display: grid;
+			grid-template-columns: 20% 20% 20% 20% 20%;
+			align-items: center;
+			justify-content: center;
+
+		}
+
+		.img {
+			height: 40px;
+			width: 40px;
+			display: block;
+			margin-left: auto;
+			margin-right: auto;
+		}
+
+		.topstyleofwords {
+			background-color: none;
+			height: 100%;
+			align-items: center;
+			border: none;
+			width: 100%;
+			display: grid;
+			grid-template-columns: 20% 80%;
+			padding: none;
+			margin: none;
+			display: grid;
+			grid-auto-flow: column;
+			grid-template-columns: auto;
+			align-items: center;
+			justify-content: center;
+			gap: 15px;
+			color: #8cf7c3;
+		}
+
+		.buttonjava {
+			min-width: 100%;
+			height: 100%;
+			margin: none;
+			padding: none;
+			border: none;
+			background-color: #29BB81;
+		}
+
+		.buttonjava:hover {
+			cursor: pointer;
+			background-color: #32DE8A;
+		}
+
+		.ptop {
+			display: block;
+			width: 100%;
+			height: auto;
+			word-wrap: break-word;
+			font-size: 20px;
+		}
+
+		.hide {
+			display: none;
+			text-align: left;
+			position: relative;
+			padding-top: 20px;
+			width: 100%;
+			box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+		}
+
+		.hide:hover {
+			display: block;
+			background-color: #15BCE9;
+		}
+
+		.buttonjava:hover+.hide {
+			display: block;
+			background-color: #15BCE9;
+		}
+
+		.top {
+			width: 100%;
+			height: 100px;
+			text-align: center;
+		}
+
+		.topstyleofwords2 {
+			background-color: none;
+			height: 60px;
+			border: none;
+			align-self: center;
+			min-width: 100%;
+			display: grid;
+			grid-template-columns: 100%;
+			padding: none;
+			margin: none;
+		}
+
+		.buttonjava2 {
+			display: grid;
+			min-width: 100%;
+			margin: none;
+			padding: none;
+			border: none;
+			background-color: #29BB81;
+			height: 100%;
+			align-items: center;
+		}
+
+		.buttonjava2:hover {
+			cursor: pointer;
+			background-color: #32DE8A;
+		}
+
+		.wordhide {
+			padding-left: 5%;
+			width: 100%;
+			height: 25px;
+			margin-top: -16px;
+			background-color: #2A8AD3;
+			text-align: center;
+		}
+
+		.wordhide:hover {
+			background-color: #15BCE9;
+		}
+
+		.wordhide2 {
+			color: #6DF5FF;
+			text-decoration-line: none;
+			width: 100%;
+		}
+
+		.bottombar {
+			display: flex;
+			width: 100%;
+			flex-direction: row;
+			flex: auto;
+			color: #8CF7C3;
+			background-color: #29BB81;
+		}
+
+		.colbar {
+			margin-inline: auto;
+			margin-block: 20px;
+		}
+
+		.smallheadbar a {
+			color: #8CF7C3;
+		}
+
+		.smallheadbar a:hover {
+			color: #6DF5FF;
+		}
+	</style>
+	<script defer src="website.js">
+	</script>
+</head>
+
+<body>
+	<div class="topbar">
+		<div class="bluelineright">
+			<img class="img"
+				src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqwokRGQxdeoNHLraCCxgSIRn2V6tM7C74PWdwMx9wVFBmbEupGUmeq_qO1jd5JpBEJlU&usqp=CAU"
+				alt="">
+		</div>
+		<div class="dropdowns">
+			<div class="top">
+				<button class="buttonjava">
+					<div class="topstyleofwords">
+						<span class="material-symbols-outlined">arrow_drop_down </span>
+						<p class="ptop"> Volunteer Opportunities </p>
+					</div>
+				</button>
+				<Div class="hide">
+					<p class="wordhide"><a class="wordhide2" href="#">Backpack Project</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Richland High School</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Boy Scout Troop 2025</a></p>
+				</Div>
+			</div>
+			<div class="top">
+				<button class="buttonjava">
+					<div class="topstyleofwords">
+						<span class="material-symbols-outlined"> arrow_drop_down </span>
+						<p class="ptop"> Sight Seeing </p>
+					</div>
+				</button>
+				<Div class="hide">
+					<p class="wordhide"><a class="wordhide2" href="#">Inclined plane</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Staple Bend Tunnel</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Heritage Discovery Center</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Flood Museum</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Galitzen State Forest</a></p>
+				</Div>
+			</div>
+			<div class="top">
+				<button class="buttonjava">
+					<div class="topstyleofwords">
+						<span class="material-symbols-outlined"> arrow_drop_down </span>
+						<p class="ptop"> Resturants </p>
+					</div>
+				</button>
+				<Div class="hide">
+					<p class="wordhide"><a class="wordhide2" href="#">Dine-in</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Fast-food</a></p>
+				</Div>
+			</Div>
+			<div class="top">
+				<div class="buttonjava2">
+					<div class="topstyleofwords2">
+						<p class="ltop"> History </p>
+					</div>
+				</div>
+			</div>
+			<div class="top">
+				<div class="buttonjava2">
+					<div class="topstyleofwords2">
+						<p class="ltop"> Reference </p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="blueline"></div>
+	</div>
+	<div class="page-wrapper">
+		<div class="section-timeline-header">
+			<div class="container">
+				<div class="padding-vertical-xlarge">
+					<div class="timeline-main-heading-wrapper">
+						<div class="margin-bottom-medium">
+							<h2>The History of Johnstown</h2>
+						</div>
+						<p class="paragraph-large">The city of Johnstown has been through a lot. There have been many different eras
+							that the city has experienced. Not all of these events have been good, but all of them have contributed to
+							Johnstown’s rich history.</p>
+						</div>
+				</div>
+			</div>
+		</div>
+		<div class="section-timeline">
+			<div class="container">
+				<div class="timeline-elements">
+					<div class="timeline-progress">
+						<div class="timeline-progress-bar"></div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> 1770s </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									The Adams family, who were among the earliest settlers in Cambria County, entered a confrontation with
+									native americans that resulted in their death. Although, there is a rumor of their graves on Rachel Hill,
+									there is a confirmed grave of a native American and Sam Adams near the local Galleria Mall.
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> 1800 </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									Although there were settlers living around here for around 30 years, the city of Johnstown is
+									offically founded.
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> May 31st 1889 </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									The South Fork Hunting & Fishing Club failed to adequately repair existing damages. When the new owners took
+									ownership of the South Fork Dam, they also lowered the height of the dam, which later caused it to
+									fail and cause a flood that killed 2,209 people and cause 17 million dollars worth of property damages.
+								</div>
+							</div>
+
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> 1914 </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									The Richland School District is officially formed without a high school, only educating students up
+									until 8th grade.
+								</div>
+							</div>
+
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> March 17th 1936 </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									Multiple days of heavy rain brought flooding with 17 feet of water that covered a third of the city and
+									resulted in the death of 25 people.
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> 1940s </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									The Johnstown Mafia was founded by Joe Regino, and it was ran off of gambling and bribing city
+									officials
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> 1960s </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									As government attention in the area increased, mob activities decreased to avoid detection.
+									Eventually, the mob ceased its operations all together.
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="timeline-element">
+						<div class="timeline-left">
+							<div class="timeline-element-date-text"> July 19-20 1977 </div>
+						</div>
+						<div class="timeline-center">
+							<div class="timeline-circle"></div>
+						</div>
+						<div class="timeline-right">
+							<div class="margin-bottom-xlarge">
+								<div class="timeline-text">
+									After a massive storm that brought 12 inches of rain, six dams failed, the largest of which was the
+									Laurel Run Dam, resulted in the death of 41 people. Ron Shawley was quoted as saying, “It was
+									like somebody dropped an atomic bomb on Johnstown.”
+								</div>
+							</div>
+
+						</div>
+					</div>
+
+					<div class="overlay-fade-top"></div>
+					<div class="overlay-fade-bottom"></div>
+				</div>
+			</div>
+			<div style="height: 15vh;
+									background-color: white;
+									z-index: 100;"></div>
+		</div>
+	</div>
+	<div class="bottombar">
+		<div class="colbar">
+			<h3 class="headbar">Contact Us</h3>
+			<p class="smallheadbar"><a href="#" target="_blank"> Suggestion Form </a></p>
+			<p class="smallheadbar"> Email: webdesign2103.901@gmail.com </p>
+
+		</div>
+		<div class="colbar">
+			<h3 class="headbar">Webmaster Team</h3>
+			<p class="smallheadbar"> 2103-002 </p>
+			<p class="smallheadbar"> 2130-003 </p>
+			<p class="smallheadbar"> 2130-004 </p>
+			<p class="smallheadbar"> 2130-005 </p>
+			<p class="smallheadbar"> 2130-006 </p>
+			<p class="smallheadbar"> 2130-008 </p>
+		</div>
+		<div class="colbar">
+			<h3 class="headbar">Resources</h3>
+			<p class="smallheadbar"><a href="https://www.canva.com/" target="_blank"> Canva </a></p>
+			<p class="smallheadbar"><a href="https://code.visualstudio.com/" target="_blank"> Visual Studio Code </a></p>
+			<p class="smallheadbar"><a href="https://workspace.google.com/products/docs/" target="_blank"> Google Docs </a>
+			</p>
+			<p class="smallheadbar"><a href="https://postimages.org" target="_blank"> Post Images </a></p>
+			<p class="smallheadbar"><a href="https://workspace.google.com/products/forms/" target="_blank"> Google Forms </a>
+			</p>
+			<p class="smallheadbar"><a href="https://webkit.org/" target="_blank"> Webkit </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Hosting Website </a></p>
+		</div>
+		<div class="colbar">
+			<h3 class="headbar">Categories</h3>
+			<p class="smallheadbar"><a href="#" target="_blank"> Volunteer Opportunities </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Sight Seeing </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Fast Food </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Dine In Food</a></p>
+		</div>
+	</div>
+
+</body>
+
+</html>

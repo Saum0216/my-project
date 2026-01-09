@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<link rel="stylesheet"
+	href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_drop_down" />
+
+<head>
+	<style>
+		body {
+			margin: 0;
+		}
+
+		.front {
+			width: 100%;
+			height: 81vh;
+			margin-top: 110px;
+		}
+
+
+		.material-symbols-outlined {
+			margin-left: 50%;
+			font-variation-settings:
+				'FILL' 0,
+				'wght' 400,
+				'GRAD' 0,
+				'opsz' 24;
+		}
+
+		.topbar {
+			display: grid;
+			grid-template-columns: 10% 87% 3%;
+			height: 100px;
+			background-color: #29BB81;
+			width: 100%;
+			margin: 0;
+			padding: 0;
+			align-items: center;
+			justify-content: center;
+			position: fixed;
+			font-size: 20px;
+			z-index: 10000;
+			color: #8cf7c3;
+			box-shadow: 5px 0px 15px rgba(0, 0, 0, 0.5);
+		}
+
+		.dropdowns {
+			display: grid;
+			grid-template-columns: 20% 20% 20% 20% 20%;
+			align-items: center;
+			justify-content: center;
+
+		}
+
+		.img {
+			height: 40px;
+			width: 40px;
+			display: block;
+			margin-left: auto;
+			margin-right: auto;
+		}
+
+		.topstyleofwords {
+			background-color: none;
+			height: 100%;
+			align-items: center;
+			border: none;
+			width: 100%;
+			display: grid;
+			grid-template-columns: 20% 80%;
+			padding: none;
+			margin: none;
+			display: grid;
+			grid-auto-flow: column;
+			grid-template-columns: auto;
+			align-items: center;
+			justify-content: center;
+			gap: 15px;
+			color: #8cf7c3;
+		}
+
+		.buttonjava {
+			min-width: 100%;
+			height: 100%;
+			margin: none;
+			padding: none;
+			border: none;
+			background-color: #29BB81;
+		}
+
+		.buttonjava:hover {
+			cursor: pointer;
+			background-color: #32DE8A;
+		}
+
+		.ptop {
+			display: block;
+			width: 100%;
+			height: auto;
+			word-wrap: break-word;
+			font-size: 20px;
+		}
+
+		.hide {
+			display: none;
+			text-align: left;
+			position: relative;
+			padding-top: 20px;
+			width: 100%;
+			box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+		}
+
+		.hide:hover {
+			display: block;
+			background-color: #15BCE9;
+		}
+
+		.buttonjava:hover+.hide {
+			display: block;
+			background-color: #15BCE9;
+		}
+
+		.top {
+			width: 100%;
+			height: 100px;
+			text-align: center;
+		}
+
+		.topstyleofwords2 {
+			background-color: none;
+			height: 60px;
+			border: none;
+			align-self: center;
+			min-width: 100%;
+			display: grid;
+			grid-template-columns: 100%;
+			padding: none;
+			margin: none;
+		}
+
+		.buttonjava2 {
+			display: grid;
+			min-width: 100%;
+			margin: none;
+			padding: none;
+			border: none;
+			background-color: #29BB81;
+			height: 100%;
+			align-items: center;
+			color: #8cf7c3;
+		}
+
+		.buttonjava2:hover {
+			cursor: pointer;
+			background-color: #32DE8A;
+		}
+
+		.wordhide {
+			padding-left: 5%;
+			width: 95%;
+			height: 25px;
+			margin-top: -16px;
+			background-color: #2A8AD3;
+			text-align: center;
+		}
+
+		.wordhide:hover {
+			background-color: #15BCE9;
+		}
+
+		.wordhide2 {
+			color: #6DF5FF;
+			text-decoration-line: none;
+		}
+
+		.hidden {
+			opacity: 0;
+			transition: all 1.5s;
+		}
+
+		.show {
+			opacity: 1;
+		}
+
+		.bottombar {
+			display: flex;
+			width: 100%;
+			flex-direction: row;
+			flex: auto;
+			color: #8CF7C3;
+			background-color: #29BB81;
+			margin-top: 50px;
+		}
+
+		.colbar {
+			margin-inline: auto;
+			margin-block: 20px;
+		}
+
+		.smallheadbar a {
+			color: #8CF7C3;
+		}
+
+		.smallheadbar a:hover {
+			color: #6DF5FF;
+		}
+
+		.containerone {
+			width: 35%;
+			background-color: #29BB81;
+			padding: 15px;
+			margin-top: 50px;
+			margin-left: 15px;
+		}
+
+		.containertwo {
+			width: 35%;
+			background-color: #29BB81;
+			padding: 15px;
+			margin-top: 50px;
+			margin-right: 15px;
+			margin-bottom: 50px;
+			float: right;
+		}
+	</style>
+	<script defer src="website.js">
+	</script>
+</head>
+
+<body>
+	<div class="topbar">
+		<div class="bluelineright">
+			<img class="img"
+				src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqwokRGQxdeoNHLraCCxgSIRn2V6tM7C74PWdwMx9wVFBmbEupGUmeq_qO1jd5JpBEJlU&usqp=CAU"
+				alt="">
+		</div>
+		<div class="dropdowns">
+			<div class="top">
+				<button class="buttonjava">
+					<div class="topstyleofwords">
+						<span class="material-symbols-outlined">arrow_drop_down </span>
+						<p class="ptop"> Volunteer Opportunities </p>
+					</div>
+				</button>
+				<Div class="hide">
+					<p class="wordhide"><a class="wordhide2" href="#">Backpack Project</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Richland High School</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Boy Scout Troop 2025</a></p>
+				</Div>
+			</div>
+			<div class="top">
+				<button class="buttonjava">
+					<div class="topstyleofwords">
+						<span class="material-symbols-outlined"> arrow_drop_down </span>
+						<p class="ptop"> Sight Seeing </p>
+					</div>
+				</button>
+				<Div class="hide">
+					<p class="wordhide"><a class="wordhide2" href="#">Inclined plane</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Staple Bend Tunnel</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Heritage Discovery Center</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Flood Museum</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Galitzen State Forest</a></p>
+				</Div>
+			</div>
+			<div class="top">
+				<button class="buttonjava">
+					<div class="topstyleofwords">
+						<span class="material-symbols-outlined"> arrow_drop_down </span>
+						<p class="ptop"> Resturants </p>
+					</div>
+				</button>
+				<Div class="hide">
+					<p class="wordhide"><a class="wordhide2" href="#">Dine-in</a></p>
+					<p class="wordhide"><a class="wordhide2" href="#">Fast-food</a></p>
+				</Div>
+			</Div>
+			<div class="top">
+				<a href="file:///G:/My%20Drive/Chromebook%20Wallpaper/TSA/Website/timeline.html">
+					<div class="buttonjava2">
+						<div class="topstyleofwords2">
+							<p class="ltop"> History </p>
+						</div>
+					</div>
+				</a>
+			</div>
+			<div class="top">
+				<div class="buttonjava2">
+					<div class="topstyleofwords2">
+						<p class="ltop"> Reference </p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="blueline"></div>
+	</div>
+	<section class="hidden">
+		<img class="front"
+			src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Aspect-ratio-16x9.svg/2560px-Aspect-ratio-16x9.svg.png">
+	</section>
+	<section class="hidden">
+	<div class="containerone">
+		<div class="textone">
+			<p> <strong>What to do here?</strong><br> The structure of power in Nazi Germany is similar to “Anthem” because
+				they both have ruling bodies with absolute power. In Nazi Germany, the ruling body is Adolf HItler. In “Anthem,”
+				the main ruling body is the World Council. In both cases, the bodies have complete control of their societies,
+				and they can do whatever they want.
+			</p>
+		</div>
+	</div>
+	</section>
+	<section class="hidden">
+	<div class="containertwo">
+		<div class="textwo">
+			<p> <strong>What to do here?</strong><br> The structure of power in Nazi Germany is similar to “Anthem” because
+				they both have ruling bodies with absolute power. In Nazi Germany, the ruling body is Adolf HItler. In “Anthem,”
+				the main ruling body is the World Council. In both cases, the bodies have complete control of their societies,
+				and they can do whatever they want.
+			</p>
+		</div>
+	</div>
+	</section>
+	<div class="bottombar">
+		<div class="colbar">
+			<h3 class="headbar">Contact Us</h3>
+			<p class="smallheadbar"><a href="#" target="_blank"> Suggestion Form </a></p>
+			<p class="smallheadbar"> Email: webdesign2103.901@gmail.com </p>
+
+		</div>
+		<div class="colbar">
+			<h3 class="headbar">Webmaster Team</h3>
+			<p class="smallheadbar"> 2103-002 </p>
+			<p class="smallheadbar"> 2130-003 </p>
+			<p class="smallheadbar"> 2130-004 </p>
+			<p class="smallheadbar"> 2130-005 </p>
+			<p class="smallheadbar"> 2130-006 </p>
+			<p class="smallheadbar"> 2130-008 </p>
+		</div>
+		<div class="colbar">
+			<h3 class="headbar">Resources</h3>
+			<p class="smallheadbar"><a href="https://www.canva.com/" target="_blank"> Canva </a></p>
+			<p class="smallheadbar"><a href="https://code.visualstudio.com/" target="_blank"> Visual Studio Code </a>
+			</p>
+			<p class="smallheadbar"><a href="https://workspace.google.com/products/docs/" target="_blank"> Google Docs
+				</a>
+			</p>
+			<p class="smallheadbar"><a href="https://postimages.org" target="_blank"> Post Images </a></p>
+			<p class="smallheadbar"><a href="https://workspace.google.com/products/forms/" target="_blank"> Google Forms
+				</a>
+			</p>
+			<p class="smallheadbar"><a href="https://webkit.org/" target="_blank"> Webkit </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Hosting Website </a></p>
+		</div>
+		<div class="colbar">
+			<h3 class="headbar">Categores</h3>
+			<p class="smallheadbar"><a href="#" target="_blank"> Volunteer Opportunities </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Sight Seeing </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Fast Food </a></p>
+			<p class="smallheadbar"><a href="#" target="_blank"> Dine In Foo</a></p>
+		</div>
+	</div>
+</body>
+
+</html>
